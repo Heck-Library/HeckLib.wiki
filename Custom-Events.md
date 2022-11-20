@@ -43,23 +43,6 @@ This page documents custom events and their usage.
 >> ### Supported properties
 >> - `.track(string|string[])` Assigns the track of the animation.
 >> - `.easing(string)` Assigns the easing used for the animation.
->> - `.pos(vec3|vec3[])` Assigns the position animation.
->> - `.defPos(vec3|vec3[])` Assigns the definitePosition animation.
->> - `.rot(vec3|vec3[])` Assigns the rotation animation.
->> - `.scale(vec3|vec3[])` Assigns the scale animation.
->> - `.color(vec4|vec4[])` Assigns the color animation.
->> - `.dis(vec1|vec1[])` Assigns the dissolve animation.
->> - `.disArr(vec1|vec1[])` Assigns the dissolveArrow animation.
->> - `.interactable(vec1|vec1[])` Assigns the interactable animation.
-
->## AssignPathAnimation
->AssignPathAnimation events are created with the following.
->```ts
->new PathAnimation(time)
->```
->> ### Supported properties
->> - `.track(string|string[])` Assigns the track of the animation.
->> - `.easing(string)` Assigns the easing used for the animation.
 >> - `.duration(number)` Assigns the animation duration in beats.
 >> - `.pos(vec3|vec3[])` Assigns the position animation.
 >> - `.localPos(vec3|vec3[])` Assigns the localPosition animation.
@@ -71,6 +54,23 @@ This page documents custom events and their usage.
 >> - `.disArr(vec1|vec1[])` Assigns the dissolveArrow animation.
 >> - `.interactable(vec1|vec1[])` Assigns the interactable animation.
 >> - `.time(vec1|vec1[])` Assigns the time animation. (Try to avoid using this)
+
+>## AssignPathAnimation
+>AssignPathAnimation events are created with the following.
+>```ts
+>new PathAnimation(time)
+>```
+>> ### Supported properties
+>> - `.track(string|string[])` Assigns the track of the animation.
+>> - `.easing(string)` Assigns the easing used for the animation.
+>> - `.pos(vec3|vec3[])` Assigns the position animation.
+>> - `.defPos(vec3|vec3[])` Assigns the definitePosition animation.
+>> - `.rot(vec3|vec3[])` Assigns the rotation animation.
+>> - `.scale(vec3|vec3[])` Assigns the scale animation.
+>> - `.color(vec4|vec4[])` Assigns the color animation.
+>> - `.dis(vec1|vec1[])` Assigns the dissolve animation.
+>> - `.disArr(vec1|vec1[])` Assigns the dissolveArrow animation.
+>> - `.interactable(vec1|vec1[])` Assigns the interactable animation.
 
 >## AssignPlayerToTrack
 >AssignPlayerToTrack events are created with the following.
