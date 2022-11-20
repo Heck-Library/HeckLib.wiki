@@ -83,6 +83,14 @@ This page shows the basic usage of objects and what you can do with them.
 > This selects all notes and allows you to edit them
 >
 > Doing this with walls is literally the same, you just replace `notes` with `walls`.
+> ### Advanced Filters
+> You can also add parameters to filters. These parameters are `type` and `direction`.
+>
+> The code below would target all red notes between times `69` and `420` that are facing down.
+> ```ts
+> filter(notes, 69, 420, Prop.Note.Type.Red, Prop.Note.Direction.Down);
+> ```
+> Yes, it is a bit long syntax but at least it's all in one function.
 > ## Tracks
 > To add a track to an object, you would use this syntax.
 > ```ts
