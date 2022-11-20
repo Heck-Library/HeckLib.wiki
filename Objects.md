@@ -73,3 +73,26 @@ This page shows the basic usage of objects and what you can do with them.
 >```
 >>### Supported properties
 >> - `.duration(number)` Sets the duration of the wall.
+
+# Object editing
+> ## Filtering
+> You can edit objects by filtering them out first, the syntax for selecting notes between time values `8` and `16` would be.
+> ```ts
+> filter(notes, 8, 16);
+> ```
+> This selects all notes and allows you to edit them
+>
+> Doing this with walls is literally the same, you just replace `notes` with `walls`.
+> ## Editing Custom Data
+> Once you've filtered your notes, you can start adding custom data to them like this.
+> ```ts
+>new CustomData(filter(notes, 8, 16))
+>   .fake(true)
+>   .interactable(false)
+>   .posAnim([
+>       [random(-8, -8), random(0, 4), 0, 0],
+>       [0, 0, 0, 0.45, ease.Out.Circ]
+>   ]);
+>```
+> The syntax above would make all notes between `8` and `16` fake and not interactable. In addition to that, they have a randomised path for position.
+> 
