@@ -83,6 +83,12 @@ This page shows the basic usage of objects and what you can do with them.
 > This selects all notes and allows you to edit them
 >
 > Doing this with walls is literally the same, you just replace `notes` with `walls`.
+> ## Tracks
+> To add a track to an object, you would use this syntax.
+> ```ts
+> track(filter(notes, 8, 16), ["deez", "nuts"]);
+> ```
+> That would add the tracks `deez` and `nuts` to all notes between `8` and `16`.
 > ## Editing Custom Data
 > Once you've filtered your notes, you can start adding custom data to them like this.
 > ```ts
