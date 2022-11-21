@@ -67,5 +67,6 @@ This will create a new environment enhancement object. This can be used to manip
 > ```
 > This would essentially just disable all environment objects that have `PS` in their name.
 >> ### Supported properties
->> - `.id(string|RegExp)` The key to match with the environment objects.
 >> - `.method("Regex"|"Contains"|"Exact")` The lookup method for the ID.
+>> - `.id(string|RegExp)` The key to match with the environment objects.
+>><br>Regex is done different from other methods. Instead of surrounding it with quotation marks, it uses forward slashes. Here's a regex example `/SidePS\w/`. 
