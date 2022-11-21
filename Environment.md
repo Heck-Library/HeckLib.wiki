@@ -61,8 +61,7 @@ This will create a new environment enhancement object. This can be used to manip
 > This is a bit more complicated subject. This page contains a simple explanation of it.
 > ```ts
 > new Environment
->       .id("PS")
->       .method("Contains")
+>       .contains("PS")
 >       .active(false)
 > ```
 > This would essentially just disable all environment objects that have `PS` in their name.
