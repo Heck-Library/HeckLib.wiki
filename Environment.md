@@ -69,4 +69,4 @@ This will create a new environment enhancement object. This can be used to manip
 >> ### Supported properties
 >> - `.method("Regex"|"Contains"|"Exact")` The lookup method for the ID.
 >> - `.id(string|RegExp)` The key to match with the environment objects.
->><br>Regex is done different from other methods. Instead of surrounding it with quotation marks, it uses forward slashes. Here's a regex example `/SidePS\w/`. 
+>><br>Regex is done different from other methods. Instead of surrounding it with quotation marks, it uses forward slashes. Here's a regex example `/SidePS\w/`. A good playground for regex that also contains a reference dictionary can be found <a href="https://regex101.com/">here on Regex101</a>.
