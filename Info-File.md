@@ -73,3 +73,23 @@ This page documents the `info.dat` and usage.
 >> - `.overrideEnvironment(boolean)` Turns on player's selected environment instead of the map's environment.
 >> - `.overrideColors(boolean)` Uses player colors instead of map note colors.
 >> - `.countersPlus(boolean)` Turns on counters+.
+#
+## Suggestions
+> Suggestions can be set by using the Suggestion class.
+> ```ts
+> new Suggestion()
+> ```
+> Similar to other classes, properties are added with methods.
+> ### Supported properties
+>> - `.chroma()` sets Chroma as a suggested mod.
+>> - `.cinema()` sets Cinema as a suggested mod.
+## Requirements
+> Requirements can be set by using the Requirement class.
+> ```ts
+> new Requirement()
+> ```
+> Similar to other classes, properties are added with methods.
+> ### Supported properties
+>> - `.noodle()` sets Noodle Extensions as a required mod.
+>> - `.chroma()` sets Chroma as a required mod.
+>> - `.cinema()` sets Cinema as a required mod.
