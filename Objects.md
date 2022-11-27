@@ -103,10 +103,43 @@ This page shows the basic usage of objects and what you can do with them.
 >new CustomData(filter(notes, 8, 16))
 >   .fake(true)
 >   .interactable(false)
->   .posAnim([
->       [random(-8, -8), random(0, 4), 0, 0],
->       [0, 0, 0, 0.45, ease.Out.Circ]
->   ]);
 >```
-> The syntax above would make all notes between `8` and `16` fake and not interactable. In addition to that, they have a randomised path for position.
+> The syntax above would make all notes between `8` and `16` fake and non-interactable.
+>
+> Animations work in a similar way.
+> ```ts
+>new Animation(filter(notes, 8, 16))
+>    .pos([
+>        [0, 5, 0, 0],
+>        [0, 0, 0, 0.45, ease.Out.Circ]
+>    ]);
+> ```
+> This makes all the notes spawn 5 units above normal and gradually come down to the player.
+> ## Randomising values
+> If you want to randomise an animation, such as position, you would have to use a `forEach` statement for that because of the way how classes work in TS.
+>
+> It is also recommended to create and reuse a variable for all filtered objects.
 > 
+> ```ts
+> let f;
+>
+> f = filter(notes, 0, 27.9)
+> f.forEach((x: any) => {
+>     new CustomData([x])
+>     .offset(0.5)
+>     new Animation([x])
+>     .pos([
+>         [0, random(0, 5), 0, 0],
+>         [0, 0, 0, 0.45, ease.Out.Circ]
+>     ])
+>     .localRot([
+>         [random(-50, 50), random(-50, 50), random(-170, 170), 0],
+>         [0, 0, 0, 0.25, ease.Out.Cubic]
+>     ])
+>     .rot([
+>         [random(-20, 5), random(-20, 20), random(-40, 40), 0],
+>         [0, 0, 0, 0.225, ease.Out.Circ]
+>     ])
+> });
+> ```
+> The reason for using a `forEach` statement is because otherwise every filtered object would have the same values. These values are different for every run but would still carry over to the next objects.
