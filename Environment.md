@@ -1,5 +1,5 @@
 # Environment
-Environment enhancements are fully a chroma feature and are implemented to HeckLib, however it is an experimental feature. Any bugs found should be reported to me on Discord: `Jevk#0004`.
+Environment enhancements are fully a chroma feature and are implemented to HeckLib, however it is an experimental feature. 
 
 Objects can be manipulated using environment enhancements using the Environment class.
 ```ts
