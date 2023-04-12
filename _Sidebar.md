@@ -1,1 +1,1 @@
-[Index](hecklib/docs/index.md)
+[Index](https://github.com/Heck-Library/HeckLib/blob/main/doc/index.md)
