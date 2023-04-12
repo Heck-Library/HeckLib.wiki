@@ -1,5 +1,5 @@
 - [Index](https://github.com/Heck-Library/HeckLib/blob/main/doc/index.md)
-> Custom Events
+> [Custom Events](https://github.com/Heck-Library/HeckLib/wiki/1.-Custom-Events)
 > - [AnimateComponent](https://github.com/Heck-Library/HeckLib/blob/main/doc/customEvents/animateComponent.md)
 > - [AnimateTrack](https://github.com/Heck-Library/HeckLib/blob/main/doc/customEvents/animateTrack.md)
 > - [AssignFogTrack](https://github.com/Heck-Library/HeckLib/blob/main/doc/customEvents/assignFogTrack.md)
