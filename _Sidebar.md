@@ -7,6 +7,15 @@
 > - [AssignPlayerToTrack](https://github.com/Heck-Library/HeckLib/blob/main/doc/customEvents/assignPlayerToTrack.md)
 > - [AssignTrackParent](https://github.com/Heck-Library/HeckLib/blob/main/doc/customEvents/assignTrackParent.md)
 
+> Functions
+> - [Dupe](https://github.com/Heck-Library/HeckLib/blob/main/doc/functions/dupe.md)
+> - [Filter](https://github.com/Heck-Library/HeckLib/blob/main/doc/functions/filter.md)
+> - [HSVtoRGB](https://github.com/Heck-Library/HeckLib/blob/main/doc/functions/hsvToRgb.md)
+> - [Lerp](https://github.com/Heck-Library/HeckLib/blob/main/doc/functions/lerp.md)
+> - [Polygon](https://github.com/Heck-Library/HeckLib/blob/main/doc/functions/polygon.md)
+> - [Random](https://github.com/Heck-Library/HeckLib/blob/main/doc/functions/random.md)
+> - [Track](https://github.com/Heck-Library/HeckLib/blob/main/doc/functions/track.md)
+
 > [Objects](https://github.com/Heck-Library/HeckLib/wiki/2.-Objects)
 > - [Arc](https://github.com/Heck-Library/HeckLib/blob/main/doc/objects/arc.md)
 > - [Bomb](https://github.com/Heck-Library/HeckLib/blob/main/doc/objects/bomb.md)
