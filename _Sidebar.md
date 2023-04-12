@@ -1,1 +1,1 @@
-[Index](./docs/index.md)
+[Index](hecklib/docs/index.md)
