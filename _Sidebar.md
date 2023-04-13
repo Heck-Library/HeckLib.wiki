@@ -22,3 +22,11 @@
 > - [Chain](https://github.com/Heck-Library/HeckLib/blob/main/doc/objects/chain.md)
 > - [Note](https://github.com/Heck-Library/HeckLib/blob/main/doc/objects/note.md)
 > - [Wall](https://github.com/Heck-Library/HeckLib/blob/main/doc/objects/wall.md)
+
+> [Effects](https://github.com/Heck-Library/HeckLib/blob/main/doc/effects/index.md)
+> - Note Effects
+>   - [Random Path](https://github.com/Heck-Library/HeckLib/blob/main/doc/effects/randomPath.md)
+> - Wall Effects
+>   - [Particle Tunnel](https://github.com/Heck-Library/HeckLib/blob/main/doc/effects/particleTunnel.md)
+> - Other Effects
+>   - [Distortion](https://github.com/Heck-Library/HeckLib/blob/main/doc/effects/distortion.md)
